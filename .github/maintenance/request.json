@@ -1,0 +1,35 @@
+{
+  "id": "consolidation-20261206",
+  "branches": [],
+  "release": {
+    "repo": "ssbstickysmartbuy",
+    "previous_tag": "v1.1.1",
+    "code_files": [
+      "classes/SsbStickySmartBuyFrontTrait.php"
+    ],
+    "root_files": [
+      {
+        "file": "ssbstickysmartbuy.php",
+        "version": "1.1.1"
+      }
+    ],
+    "current_version": "1.1.1",
+    "version": "1.1.2",
+    "tag": "v1.1.2",
+    "package_name": "ssbstickysmartbuy",
+    "format": "zip",
+    "asset": "ssbstickysmartbuy-1.1.2.zip",
+    "prerelease": false,
+    "composer_install": false,
+    "module_root": "",
+    "module_version": "1.1.2",
+    "name": "ssbstickysmartbuy 1.1.2",
+    "notes": "Consolidates the current default branch and outstanding branch work into one published source.\n\nUpdated runtime files: classes/SsbStickySmartBuyFrontTrait.php.\n\nValidation: 17 PHP files passed syntax validation; relevant isolated regression results are attached in validation.json. This release does not perform a production deployment."
+  },
+  "validation": {
+    "php_syntax_files": 17,
+    "php_syntax_failures": 0,
+    "passed_checks": [],
+    "scope": "Isolated fixtures; native CSRF and form tests are read-only. No payment, carrier booking or SMS is used."
+  }
+}
